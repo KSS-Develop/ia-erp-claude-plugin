@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ia-erp": {
+      "type": "http",
+      "url": "https://mcp.ia-erp.cl/mcp/facturacion"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ia-erp",
+  "owner": {
+    "name": "Ex-Volt, LLC",
+    "url": "https://ia-erp.cl"
+  },
+  "description": "Plugin oficial de IA ERP para Claude: facturación electrónica SII y gestión empresarial en Chile.",
+  "plugins": [
+    {
+      "name": "ia-erp",
+      "source": "./",
+      "description": "Conecta la facturación electrónica SII y gestión empresarial de tu empresa chilena con Claude. Requiere cuenta y suscripción activa en IA ERP."
+    }
+  ]
+}

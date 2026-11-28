@@ -1,0 +1,26 @@
+{
+  "name": "ia-erp",
+  "displayName": "IA ERP",
+  "version": "1.0.0",
+  "description": "Conecta la facturación electrónica SII y gestión empresarial de tu empresa chilena con Claude. Prepara borradores, revisa y emite con confirmación explícita.",
+  "author": {
+    "name": "Ex-Volt, LLC",
+    "url": "https://ia-erp.cl"
+  },
+  "homepage": "https://ia-erp.cl",
+  "privacyPolicyUrl": "https://ia-erp.cl/legal/privacidad",
+  "termsOfServiceUrl": "https://ia-erp.cl/legal/terminos",
+  "supportUrl": "https://ia-erp.cl/legal/",
+  "documentationUrl": "https://github.com/KSS-Develop/ia-erp-claude-plugin#readme",
+  "repository": "https://github.com/KSS-Develop/ia-erp-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "erp",
+    "facturacion-electronica",
+    "sii",
+    "chile",
+    "dte",
+    "finanzas",
+    "contabilidad"
+  ]
+}
