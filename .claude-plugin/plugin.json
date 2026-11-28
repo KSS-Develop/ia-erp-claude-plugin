@@ -1,6 +1,6 @@
 {
   "name": "ia-erp-chile",
-  "displayName": "IA ERP",
+  "displayName": "IA ERP Chile",
   "version": "1.0.0",
   "description": "Conecta la facturación electrónica SII y gestión empresarial de tu empresa chilena con Claude. Prepara borradores, revisa y emite con confirmación explícita.",
   "author": {
